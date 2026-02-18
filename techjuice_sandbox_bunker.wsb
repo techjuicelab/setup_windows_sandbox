@@ -1,0 +1,19 @@
+<Configuration>
+  <VGpu>Enable</VGpu>
+  <Networking>Disable</Networking>
+  <AudioInput>Disable</AudioInput>
+  <VideoInput>Disable</VideoInput>
+  <ProtectedClient>Enable</ProtectedClient>
+  <ClipboardRedirection>Disable</ClipboardRedirection>
+
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>C:\Users\techjuice\Documents\dev\windows_sandbox\Share</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\WinPro2024</SandboxFolder>
+      <ReadOnly>true</ReadOnly> </MappedFolder>
+  </MappedFolders>
+
+  <LogonCommand>
+    <Command>explorer.exe C:\Users\WDAGUtilityAccount\Desktop\WinPro2024</Command>
+  </LogonCommand>
+</Configuration>

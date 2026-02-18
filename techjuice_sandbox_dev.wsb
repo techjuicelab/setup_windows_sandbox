@@ -1,0 +1,18 @@
+<Configuration>
+  <VGpu>Enable</VGpu>
+
+  <Networking>Enable</Networking>
+  <PrintersRedirection>Enable</PrintersRedirection>
+
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>C:\Users\techjuice\Documents\dev\windows_sandbox\Share</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\WinPro2024</SandboxFolder>
+      <ReadOnly>false</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+
+  <LogonCommand>
+    <Command>cmd.exe /c start "TJ_Auto_Setup_Process" C:\Users\WDAGUtilityAccount\Desktop\WinPro2024\Scripts\setup.cmd</Command>
+  </LogonCommand>
+</Configuration>
